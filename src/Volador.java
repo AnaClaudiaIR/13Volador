@@ -1,4 +1,4 @@
-package PACKAGE_NAME;
-
 public interface Volador {
+    void volar();
+    void aterrizar();
 }
